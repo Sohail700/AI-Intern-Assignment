@@ -1,13 +1,12 @@
 
-
-https://github.com/user-attachments/assets/4dbb9223-69b2-4345-b322-35c3dacbe27f
-
+check the demo here =>https://github.com/user-attachments/assets/4dbb9223-69b2-4345-b322-35c3dacbe27f
 
 
 
-# Interview Accelerator — Assignment 3
 
-A working AI-powered interview preparation prototype built for the **AI Product Engineer Intern — Assignment 3** brief.
+# Interview Accelerator
+
+A working AI-powered interview preparation built for the **AI Product Engineer Intern** brief.
 
 The product takes a **Job Description (JD)** and a **Resume**, understands the role and candidate, estimates job fit, conducts a **three-level adaptive interview**, supports **voice interaction**, evaluates answers, and produces a detailed **interview performance report + preparation plan + readiness assessment**.
 
